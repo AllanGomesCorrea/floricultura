@@ -1,0 +1,11 @@
+<svg width="400" height="400" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="400" fill="#f0eee6"/>
+  <g transform="translate(140, 120)">
+    <path d="M60 40c-16-28-52-28-52 0 0 24 52 56 52 56s52-32 52-56c0-28-36-28-52 0z" fill="#d97757" opacity="0.3"/>
+    <path d="M60 80c0 0 0 60 0 60" stroke="#d97757" stroke-width="3" opacity="0.3"/>
+    <ellipse cx="40" cy="140" rx="40" ry="8" fill="#d97757" opacity="0.1"/>
+    <path d="M30 100c-20-10-30 0-20 10s20 0 20-10z" fill="#788c5d" opacity="0.3"/>
+    <path d="M90 100c20-10 30 0 20 10s-20 0-20-10z" fill="#788c5d" opacity="0.3"/>
+  </g>
+  <text x="200" y="320" text-anchor="middle" fill="#b0aea5" font-family="sans-serif" font-size="14">Imagem do produto</text>
+</svg>
